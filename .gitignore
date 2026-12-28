@@ -1,0 +1,14 @@
+# Temporary files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Local datasets
+Construction/
+Green/
+KG data/
+NSI/
+SfTraffic/
+
+# Environment variables
+.env
