@@ -12,3 +12,11 @@ SfTraffic/
 
 # Environment variables
 .env
+
+# Backup notebook
+/data_prep.ipynb
+
+# Datasets pending redistribution review
+/data/population_2011_2021.csv
+/data/construction_2023_2024.csv
+/data/sofia_childcare_dataset.csv
